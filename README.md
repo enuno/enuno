@@ -101,3 +101,7 @@ Ansible · Docker · Helm · Tailscale
 ## Connect
 
 Bug reports, pull requests, and technical discussion are welcome in each project's issue tracker. For other conversations, use [email](mailto:publicprofileresumec.profound075@slmail.me) or [X](https://twitter.com/NunoElvis).
+
+## Donations
+
+Bitcoin (BTC):  `bc1q9ua8cwhc26dj87x2g5sntvqrm7drm44tzmaf2n`
